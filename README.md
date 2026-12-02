@@ -45,4 +45,4 @@ mvn test
 ## Author
 
 **Sathya Ravichandran**, QA Automation Engineer
-[LinkedIn](your-linkedin-url) · [GitHub](https://github.com/sathyaravi)
+[LinkedIn](www.linkedin.com/in/sathyakk) · [GitHub](https://github.com/sathyaravi)
